@@ -1,0 +1,51 @@
+{
+  "data_dir": "data",
+  "ticketing": {
+    "fail_threshold": 2,
+    "repeat_threshold": 3,
+    "repeat_window_days": 7
+  },
+  "sla_minutes": { "P1": 60, "P2": 240, "P3": 480, "P4": 1440 },
+  "targets": [
+    {
+      "name": "lab-gateway",
+      "check": "ping",
+      "host": "192.168.56.1",
+      "priority": "P1",
+      "cti": { "category": "Network", "type": "Connectivity", "item": "Lab gateway" }
+    },
+    {
+      "name": "srv-dns01",
+      "check": "dns",
+      "host": "192.168.56.10",
+      "query": "srv-web01.lab.local",
+      "priority": "P1",
+      "cti": { "category": "Network Services", "type": "DNS", "item": "srv-dns01 bind9" }
+    },
+    {
+      "name": "srv-dns01-ssh",
+      "check": "tcp",
+      "host": "192.168.56.10",
+      "port": 22,
+      "priority": "P3",
+      "cti": { "category": "Server", "type": "Remote Access", "item": "srv-dns01 SSH" }
+    },
+    {
+      "name": "srv-dhcp01-ssh",
+      "check": "tcp",
+      "host": "192.168.56.11",
+      "port": 22,
+      "priority": "P3",
+      "cti": { "category": "Server", "type": "Remote Access", "item": "srv-dhcp01 SSH" }
+    },
+    {
+      "name": "srv-web01",
+      "check": "http",
+      "url": "http://192.168.56.12/",
+      "expect_status": 200,
+      "max_response_ms": 1500,
+      "priority": "P2",
+      "cti": { "category": "Application", "type": "Web Service", "item": "srv-web01 nginx" }
+    }
+  ]
+}

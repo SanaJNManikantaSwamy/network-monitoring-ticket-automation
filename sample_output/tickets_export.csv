@@ -1,0 +1,5 @@
+id,target,check,category,type,item,priority,status,outage_started_at,opened_at,resolved_at,resolution_minutes,failure_count,repeat_issue,last_detail
+INC-000001,web-portal,http,Application,Web Service,web-portal,P2,RESOLVED,2026-12-01T09:15:00Z,2026-12-01T09:20:00Z,2026-12-01T09:30:00Z,15.0,3,False,request failed: [Errno 111] Connection refused
+INC-000002,web-portal,http,Application,Web Service,web-portal,P2,RESOLVED,2026-12-01T09:45:00Z,2026-12-01T09:50:00Z,2026-12-01T09:55:00Z,10.0,2,False,request failed: [Errno 111] Connection refused
+INC-000003,ssh-bastion,tcp,Server,Remote Access,bastion SSH,P1,RESOLVED,2026-12-01T10:00:00Z,2026-12-01T10:05:00Z,2026-12-01T10:25:00Z,25.0,5,False,port 18022 Connection refused
+INC-000004,web-portal,http,Application,Web Service,web-portal,P2,RESOLVED,2026-12-01T10:15:00Z,2026-12-01T10:20:00Z,2026-12-01T10:40:00Z,25.0,5,True,request failed: [Errno 111] Connection refused

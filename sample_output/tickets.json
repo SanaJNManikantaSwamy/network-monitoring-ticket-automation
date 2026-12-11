@@ -1,0 +1,154 @@
+{
+  "next_id": 5,
+  "fail_streak": {
+    "web-portal::http": 0,
+    "ssh-bastion::tcp": 0
+  },
+  "fail_since": {},
+  "tickets": [
+    {
+      "id": "INC-000001",
+      "key": "web-portal::http",
+      "target": "web-portal",
+      "check": "http",
+      "category": "Application",
+      "type": "Web Service",
+      "item": "web-portal",
+      "priority": "P2",
+      "status": "RESOLVED",
+      "outage_started_at": "2026-12-01T09:15:00Z",
+      "opened_at": "2026-12-01T09:20:00Z",
+      "resolved_at": "2026-12-01T09:30:00Z",
+      "resolution_minutes": 15.0,
+      "failure_count": 3,
+      "last_detail": "request failed: [Errno 111] Connection refused",
+      "repeat_issue": false,
+      "timeline": [
+        {
+          "at": "2026-12-01T09:20:00Z",
+          "event": "Opened automatically after 2 failed checks: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T09:25:00Z",
+          "event": "Still failing: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T09:30:00Z",
+          "event": "Auto-resolved: check passing again (HTTP 200)"
+        }
+      ]
+    },
+    {
+      "id": "INC-000002",
+      "key": "web-portal::http",
+      "target": "web-portal",
+      "check": "http",
+      "category": "Application",
+      "type": "Web Service",
+      "item": "web-portal",
+      "priority": "P2",
+      "status": "RESOLVED",
+      "outage_started_at": "2026-12-01T09:45:00Z",
+      "opened_at": "2026-12-01T09:50:00Z",
+      "resolved_at": "2026-12-01T09:55:00Z",
+      "resolution_minutes": 10.0,
+      "failure_count": 2,
+      "last_detail": "request failed: [Errno 111] Connection refused",
+      "repeat_issue": false,
+      "timeline": [
+        {
+          "at": "2026-12-01T09:50:00Z",
+          "event": "Opened automatically after 2 failed checks: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T09:55:00Z",
+          "event": "Auto-resolved: check passing again (HTTP 200)"
+        }
+      ]
+    },
+    {
+      "id": "INC-000003",
+      "key": "ssh-bastion::tcp",
+      "target": "ssh-bastion",
+      "check": "tcp",
+      "category": "Server",
+      "type": "Remote Access",
+      "item": "bastion SSH",
+      "priority": "P1",
+      "status": "RESOLVED",
+      "outage_started_at": "2026-12-01T10:00:00Z",
+      "opened_at": "2026-12-01T10:05:00Z",
+      "resolved_at": "2026-12-01T10:25:00Z",
+      "resolution_minutes": 25.0,
+      "failure_count": 5,
+      "last_detail": "port 18022 Connection refused",
+      "repeat_issue": false,
+      "timeline": [
+        {
+          "at": "2026-12-01T10:05:00Z",
+          "event": "Opened automatically after 2 failed checks: port 18022 Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:10:00Z",
+          "event": "Still failing: port 18022 Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:15:00Z",
+          "event": "Still failing: port 18022 Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:20:00Z",
+          "event": "Still failing: port 18022 Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:25:00Z",
+          "event": "Auto-resolved: check passing again (port 18022 open)"
+        }
+      ]
+    },
+    {
+      "id": "INC-000004",
+      "key": "web-portal::http",
+      "target": "web-portal",
+      "check": "http",
+      "category": "Application",
+      "type": "Web Service",
+      "item": "web-portal",
+      "priority": "P2",
+      "status": "RESOLVED",
+      "outage_started_at": "2026-12-01T10:15:00Z",
+      "opened_at": "2026-12-01T10:20:00Z",
+      "resolved_at": "2026-12-01T10:40:00Z",
+      "resolution_minutes": 25.0,
+      "failure_count": 5,
+      "last_detail": "request failed: [Errno 111] Connection refused",
+      "repeat_issue": true,
+      "timeline": [
+        {
+          "at": "2026-12-01T10:20:00Z",
+          "event": "Opened automatically after 2 failed checks: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:20:00Z",
+          "event": "Repeat issue: 3 tickets in 7 days - RCA required"
+        },
+        {
+          "at": "2026-12-01T10:25:00Z",
+          "event": "Still failing: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:30:00Z",
+          "event": "Still failing: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:35:00Z",
+          "event": "Still failing: request failed: [Errno 111] Connection refused"
+        },
+        {
+          "at": "2026-12-01T10:40:00Z",
+          "event": "Auto-resolved: check passing again (HTTP 200)"
+        }
+      ]
+    }
+  ]
+}

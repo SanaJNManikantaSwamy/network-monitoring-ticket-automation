@@ -1,0 +1,5 @@
+# Install with:  crontab -e   (then paste these lines, fixing the path)
+# Health checks every 5 minutes
+*/5 * * * * cd /opt/network-monitoring-ticket-automation && /usr/bin/python3 -m netmon.cli check  >> data/cron.log 2>&1
+# Daily ops report at 08:00
+0 8 * * *   cd /opt/network-monitoring-ticket-automation && /usr/bin/python3 -m netmon.cli report >> data/cron.log 2>&1
